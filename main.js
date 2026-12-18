@@ -1,6 +1,6 @@
 if (window.lucide) lucide.createIcons();
 
-const header = document.querySelector('.site-header');
+const header = document.querySelector('.hdr');
 const onScroll = () => header.classList.toggle('scrolled', scrollY > 10);
 onScroll();
 addEventListener('scroll', onScroll, { passive: true });
